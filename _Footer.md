@@ -1,2 +1,3 @@
-For support, ask for help at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).    
-If you appreciate this guide, I accept [donations](https://github.com/Plailect/Guide/wiki/Donations) through both Bitcoin and PayPal.
+Para soporte, pide ayuda en[#3dshacks en Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).    
+Si aprecias esta guía, Plailect acepta [donaciones] a través de Bitcoin y PayPal.
+
