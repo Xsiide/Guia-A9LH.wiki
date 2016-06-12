@@ -13,7 +13,7 @@ Si realizaste un downgrade a 2.1.0 **en 2DS o New 3DS** y **dejaste apagada la C
 
 * Un [cartucho de juego](http://www.3dsdb.com/) que contenga una actualización a 4.X.
 * [Decrypt9WIP 20160118](https://github.com/d0k3/Decrypt9WIP/releases/tag/20160118)
-* Un backup de la NAND válido de alguna clase.
+* Un backup válido de la NAND de alguna clase.
 
 #### Instrucciones
 
