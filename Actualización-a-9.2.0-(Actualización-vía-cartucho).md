@@ -20,6 +20,6 @@ Esta sección de la guía es solo una parte de la sección [Actualización a 9.2
 4. Intenta iniciar el juego.
 5. Actualiza cuando te lo solicite.
 
-**No** se actualizará el navegador en tu sistema ni instalará el navegador si no lo tienes. **Sólo** se actualizará la versión actual del sistema *(por ejemplo, 2.1.0-0 -> 6.0.0-0)*. El último número (el -0) **no** cambiará.
+**No** se actualizará el navegador en tu sistema ni se instalará el navegador si no lo tienes previamente. **Sólo** se actualizará la versión actual del sistema *(por ejemplo, 2.1.0-0 -> 6.0.0-0)*. El último número (el -0) **no** cambiará.
 
 Ahora puedes actualizar a 9.2.0 con uno de los métodos en la sección correspondiente de la tabla de actualización a 9.2.0 [aquí](https://github.com/Plailect/Guide/wiki/9.2.0-Update).
