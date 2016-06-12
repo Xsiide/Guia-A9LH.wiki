@@ -1,41 +1,31 @@
 ##[AGE (a9lh guide enhancement)](http://bob.me.tz/age/)
 
-[Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
-[Para visitar este tutorial en Español, pulsa aquí (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
-[Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)    
-[~~Para visitar este tutorial em Português Brasileiro, clique aqui (traduzido por Haagenti).~~](https://github.com/Haagenti/Guide-pt_BR/wiki)    
-[Für den Deutschen Guide klickt hier (Übersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
-[~~如需查看本教程的中文版，请点击这里（由majia67翻译）（未完成）~~](
-https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
+#### Lee todas las páginas introductorias antes de empezar.
 
-**The crossed out translations are out of date and include instructions that, if followed, will BRICK your device!**
+**Antes de empezar con la guía, debes saber los riesgos del hacking de 3DS: CADA VEZ que modificas tu sistema, hay un riesgo potencial de un brick NO RECUPERABLE. Son raros, pero existiendo la posibilidad asegúrate de guir exactamente TODAS las instrucciones de la guía.**
 
-#### Read all of the introductory pages before proceeding.
+Esta guía está diseñanda para ayudar al usuario a llevar una 3DS completamnete no modificada desde el firmware original a un firmware personalizado (CFW) potenciado por arm9loaderhax (el cual permite control total del dispositivo por cosas tales como instalar software en el home menu)
 
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+**Hay confusión entre los usuarios acerca de los dispositivos que poseen y sus nombre. Mira [esta](https://github.com/Plailect/Guide/wiki/Device-Info) página para ver imágenes de cada tipo de 3DS.**
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+Esta guía funciona con New 3DS, Old 3DS, y 2DS en las regiones EUR, JPN, o USA con firmware 11.0.0 o menor.
 
-**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
+Esta guía usa arm9loaderhax, el método más nuevo y mejor de Custom Firmware que nos da control total del sistema en milisegundos desde el boot, similar al efecto de BootMii para la Wii. Los beneficios de esto son numerosos, y como tal, se recomienda utilizar esta guía sobre cualquier otra que se base en el software obsoleto (tales como menuhax o rxTools). (Usamos rxTools en la guía de actualización a 9.2.0 porque ningún otro soporta versiones de software tan antiguas).
 
-This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JPN, or USA regions on firmware 11.0.0 or below.
 
-This guide uses arm9loaderhax, the newest and best method of Custom Firmware that gives us nearly full control of the system only milliseconds into boot, which is similar to the effect of BootMii for the Wii. The benefits of this are numerous, and as such it is recommended to use this guide over any other that relies on outdated software (such as menuhax or rxTools). (We use rxTools in the 9.2.0 update guide because nothing else supports very old software versions.)
+Esta guía te llevará a través de los pasos para conseguir un punto de entrada al Homebrew Launcher, el downgrade a 9.2.0 para habilitar exploits ARM9-kernel que fueron bloqueados, downgrade a 2.1.0 para obtener el OTP-único, después la instalación de arm9loaderhax + Luma3DS para homebrew permanente en SysNAND y verdadero firmware personalizado.
 
-This guide will take you through the steps of getting an entrypoint into the HomeBrew Launcher, downgrading to 9.2.0 to re-enable ARM9-kernel exploits that were blocked, downgrading to version 2.1.0 to get the console-unique OTP, then installing arm9loaderhax + Luma3DS for permanent homebrew on SysNAND and true custom firmware.
+**Si todo va según lo previsto, no se perderá ningún dato y terminarás con todo lo que comenzaste (juegos, NNID, partidas guardades, etc serán preservado).**
 
-**If everything goes according to plan, you will lose no data and end up with everything that you started with (games, NNID, saves, etc will be preserved).**
+Las regiones China, Korea, y Taiwan se lanzaron con versiones 4.X lo cual es posterior al bloqueo del OTP, y como tal *no permite* el downgrade para obtener el OTP o utilizar arm9loaderhax.
 
-The China, Korea, and Taiwan regions shipped with version 4.X which is after the OTP lockout, and as such *cannot* downgrade far enough to get their OTP or use arm9loaderhax.
+Una gran parte de esta guía es realizar dumps de la NAND y downgrades, por lo que todo el proceso puede tomar *varias* horas gracias a la lentitud del procesador de la 3DS.
 
-A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
+Las regiones C, K, y T son capaces de cambiar a T, E o J temporalmente, pero esto está fuera del alcance de esta guía.
 
-C, K, and T regions may be able to switch to U, E, or J temporarily but that is outside of the scope of this guide.
+Esta guía fue escrita por mí con el proceso de perfeccionamiento y el software desarrollado por la buena gente de en más de [#Cakey en Freenode](http://webchat.freenode.net/?channels=%23Cakey). Ve la página de créditos para los créditos completos, esta guía no existiría sin ellos.
 
-This guide was written by me with the process refined and software developed by the fine folks over at [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey). See the credits page for the full credits, this guide would not exist without them.
-
-Sha256Sum | Zip File
+Sha256Sum | Archivo Zip
 :---: | :---:
 <sub>5736ec8d40303b549f11c06b3811817531e17646a91ee2bb0d94afff69cf3a4e</sub> | <sub>2.1.0E(Full).zip</sub>
 <sub>95520c64f3b42a13b8bf266b86edbef9e3ec5e32643ebb6c97f846c2a2647980</sub> | <sub>2.1.0J(Full).zip</sub>
