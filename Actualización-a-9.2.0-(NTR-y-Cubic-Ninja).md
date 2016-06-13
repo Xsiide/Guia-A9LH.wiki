@@ -35,7 +35,7 @@ Esta sección de la guía es solo una parte de la sección [Actualización a 9.2
 
 ##### Sección I - Preparación
 
-1. Instala WAMP en la carpeta por defecto.
+1. Instala WAMP en el directorio por defecto.
 2. Copia los contenidos de `3ds-private-update-server.zip` en `C:\wamp\www\` (sobrescribe los archivos existentes).
 3. Copia `index.php` en `C:\wamp\www\` (sobrescribe los archivos existentes).
 4. Copia la carpeta `updates` desde el archivo zip del firmware 9.2.0 en `C:\wamp\www\`.
