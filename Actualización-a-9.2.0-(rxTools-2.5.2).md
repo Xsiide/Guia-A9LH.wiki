@@ -1,44 +1,45 @@
-Most 3DS CFW applications and software are designed for use with a SysNAND version between 9.0.0 and 9.2.0. If you are below version 9.0.0, you will need to use this guide to update your 3DS without going all the way to the latest version.    
+La mayoría de las aplicaciones y software CFW están diseñados para funcionar en una versión de la SysNAND entre 9.0.0 y 9.2.0. Si estás en una versión menor a 9.0.0, tendrás que usar esta guía para actualizar tu 3DS sin tener que instalar el firmware más actual.
 
-If you are on versions 9.0.0 through 10.7.0 you can just follow the instructions [here](https://github.com/Plailect/Guide/wiki/Get-Started).
+Si estás en entre la versión 9.0.0 y 10.7.0, puedes seguir [estas](https://github.com/Plailect/Guide/wiki/Get-Started) instrucciones.
 
-If you already have a RedNAND setup, this guide deals exclusively with SysNAND and you should follow all instructions from within or applying to SysNAND.
+Si ya tienes una RedNAND configurada, esta guía solo trata de SysNAND y todas las instrucciones se ejecutan o se aplican a la SysNAND.
 
-Note that the terms EmuNAND and RedNAND refer to slightly different implementations of [the same concept](http://3dbrew.org/wiki/NAND_Redirection).
+Ten en cuenta que los términos EmuNAND y RedNAND se refieren a distintas implementaciones del [mismo concepto](http://3dbrew.org/wiki/NAND_Redirection).
 
-This section of the guide is just a part of the larger [9.2.0 Update](https://github.com/Plailect/Guide/wiki/9.2.0-Update) section.
+Esta sección de la guía es solo una parte de la sección [Actualización a 9.2.0](https://github.com/Plailect/Guide/wiki/9.2.0-Update).
 
-#### What you need
+
+#### Lo necesario
 
 * [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
 * [rxTools 2.5.2](https://github.com/roxas75/rxTools/releases/download/2.5.2/release.rar) ([Mirror](http://rxtools.net/php/downloads.php?dl=rxTools%20v2.5.2))
 * [Decrypt9WIP 20160118](https://github.com/d0k3/Decrypt9WIP/releases/tag/20160118)
-* The latest release of [sysUpdater](https://github.com/profi200/sysUpdater/releases/)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases/)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The 9.2.0 firmware pack zip file for your device and region:
+* La última versión de [sysUpdater](https://github.com/profi200/sysUpdater/releases/)
+* La última versión de [FBI](https://github.com/Steveice10/FBI/releases/)
+* La última versión de [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* El pack firmware 9.2.0 para tu consola y región:
  +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
  +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
  +    [New 3DS 9.2.0 - USA](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))    
  ~
- +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+ +    [Old 3DS o 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+ +    [Old 3DS o 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
+ +    [Old 3DS o 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
 
-#### Instructions
+#### Instrucciones
 
-2. Copy `slot0x25keyX.bin` to the root of your SD card
-2. Copy `rxTools.dat` from the rxTools zip to the root of your SD card
-3. Copy `Launcher.dat` and `Decrypt9WIP.dat` from the Decrypt9WIP zip to the root of your SD card
-5. Delete any existing `updates` folder from your SD card if there is one
-6. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-7. Copy sysUpdater.cia from the sysUpdater zip to the root of your SD card
-8. Eject your SD card and put it back in your 3DS
-9. Open the browser and go to one of the following URLs on your 3DS
+2. Copia `slot0x25keyX.bin` en la raíz de tu tarjeta SD.
+2. Copia `rxTools.dat` desde el zip de rxTools en la raíz de tu tarjeta SD.
+3. Copia `Launcher.dat` y `Decrypt9WIP.dat` desde el zip de Decrypt9WIP en la raíz de tu tarjeta SD.
+5. Elimina la carpeta `updates` de la tarjeta SD si existe una.
+6. Copia la carpeta `updates` desde el archivo zip del firmware 9.2.0 en la raíz de tu tarjeta SD.
+7. Copia sysUpdater.cia desde el zip de sysUpdater en la raíz de tu tarjeta SD.
+8. Extrae tu tarjeta SD y colócala en tu 3DS.
+9. Inicia el navegador y ve a una de las siguentes URL en tu 3DS
     + `http://go.gateway-3ds.com/`
     + `http://www.reboot.ms/3ds/load.html?Launcher.dat`
     + `http://dukesrg.github.io/?Decrypt9WIP.dat`
