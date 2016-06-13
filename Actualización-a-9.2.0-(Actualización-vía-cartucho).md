@@ -14,7 +14,7 @@ Esta sección de la guía es solo una parte de la sección [Actualización a 9.2
 
 #### Instrucciones
 
-1. Inicia tu 3DS en modo de recuperación presionando L+R+A+ARRIBA mientras la prendes.
+1. Inicia tu 3DS en modo de recuperación presionando L+R+A+ARRIBA mientras la enciendes.
 2. Rechaza la actualización y reinicia.
 3. Inserta el juego e la consola.
 4. Intenta iniciar el juego.
