@@ -48,7 +48,7 @@ Esta sección de la guía es solo una parte de la sección [Actualización a 9.2
     + `http://dukesrg.github.io/?Decrypt9WIP.dat`
 10. Si el exploit es exitoso, se ejecutará Decrypt9.
 10. Ve a "SysNAND File Options", luego selecciona la opción "Dump Health & Safety" para extraer la aplicación 'Salud y Seguridad' como `hs.app`.
-12. Presiona Select para desmontar tu tarjeta SD card, luego insértala en tu PC.
+12. Presiona Select para desmontar tu tarjeta SD, luego insértala en tu PC.
 13. Descomprime Universal Inject Generator, luego copia `hs.app` desde tu tarjeta SD y copia `FBI.cia` desde el zip de FBI en la carpeta `input`.
 14. Ejecuta `go.bat`.
 15. Copia `FBI_inject_with_banner.app` a la raíz de tu tarjeta SD y reinserta tu tarjeta SD en tu 3DS.
