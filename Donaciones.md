@@ -1,4 +1,4 @@
-He agregado esto por varias solicitudes.
+He agregado esto debido a múltiples solicitudes.
 
 Si aprecias esta guía, acepto donaciones a través de:
 
