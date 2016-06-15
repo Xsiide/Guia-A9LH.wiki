@@ -39,16 +39,16 @@ Esta sección de la guía es solo una parte de la sección [Actualización a 9.2
 6. Copia la carpeta `updates` desde el archivo zip del firmware 9.2.0 en la raíz de tu tarjeta SD.
 7. Copia sysUpdater.cia desde el zip de sysUpdater en la raíz de tu tarjeta SD.
 8. Extrae tu tarjeta SD y colócala en tu 3DS.
-9. Inicia el navegador y ve a una de las siguentes URL en tu 3DS
+9. Inicia el navegador y ve a una de las siguientes URL en tu 3DS:
     + `http://go.gateway-3ds.com/`
     + `http://www.reboot.ms/3ds/load.html?Launcher.dat`
     + `http://dukesrg.github.io/?Decrypt9WIP.dat`
 10. Si el exploit es exitoso, se ejecutará Decrypt9.
-11. Ve a "SysNAND File Options", luego selecciona la opción "Dump Health & Safety" para dumpear 'Salud y seguridad' como `hs.app`.
+11. Ve a "SysNAND File Options", luego selecciona la opción "Dump Health & Safety" para extraer la aplicación 'Salud y Seguridad' como `hs.app`.
 12. Presiona Select para desmontar tu tarjeta SD card, luego insértala en tu PC.
-13. Extrae Universal Inject Generator, luego copia `hs.app` desde tu tarjeta SD y copia `FBI.cia` desde el zip de FBI en la carpeta `input`.
+13. Descomprime Universal Inject Generator, luego copia `hs.app` desde tu tarjeta SD y copia `FBI.cia` desde el zip de FBI en la carpeta `input`.
 14. Ejecuta `go.bat`.
-15. Copia `FBI_inject_with_banner.app` a la raíz de tu tarjeta SD y reinsértala en tu 3DS.
+15. Copia `FBI_inject_with_banner.app` a la raíz de tu tarjeta SD y reinserta tu tarjeta SD en tu 3DS.
 16. Presiona B en Decrypt9, luego ve a "SysNAND File Options" y selecciona la opción "Inject Health & Safety".
 17. Presiona abajo una vez para seleccionar `FBI_inject_with_banner.app`, luego presiona A para injectar.
 18. Regresa al menú "EmuNAND file options" en Decrypt9 *(Si tienes una configurada)*
@@ -65,8 +65,8 @@ Esta sección de la guía es solo una parte de la sección [Actualización a 9.2
 21. Permite que se instalen los archivos necesarios.
 23. Selecciona `Devmode`
 24. Tu 3DS se reiniciará en el home menu.
-25. Eejecuta la aplicación Salud y Seguridad (que ahora es FBI).
+25. Ejecuta la aplicación Salud y Seguridad (que ahora es FBI).
 26. Navega hasta el archivo `sysUpdater.cia` y presiona A para instalarlo.
-28. Presiona el botón home para ir al home menu, luego ejecuta sysUpdater y presiona A para instalar el FW.
+28. Presiona el botón home para ir al home menu, luego ejecuta la aplicación sysUpdater y presiona A para instalar el FW.
 
 Ahora puedes seguir el resto de la guía desde [aquí](https://github.com/Plailect/Guide/wiki/Get-Started).
