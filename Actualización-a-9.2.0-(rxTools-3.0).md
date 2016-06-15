@@ -59,9 +59,9 @@ Esta sección de la guía es solo una parte de la sección [Actualización a 9.2
 19. Ve al menú "SysNAND file options" en el menú principal.
 29. Realiza un backup de la SysNAND como `sysNAND.bin`
 7. Presiona Select en el menú principal para desmontar tu tarjeta SD.
-8. Inserta tu tarjeta SD en tu PC, luego renombra los archivos `sysNAND.bin` y `emuNAND.bin` *(Si tienes una)* como `sysNAND-OLD.bin` y `emuNAND-OLD.bin` *(Si tienes una)*
-9. Copia `sysNAND-OLD.bin` y `emuNAND-OLD.bin` *(Si tienes una)* en una carpeta segura en tu PC en caso que quieras volver a esta versión.
-10. Elimina `sysNAND-OLD.bin` y `emuNAND-OLD.bin` *(Si tienes una)* de tu tarjeta SD.
+8. Inserta tu tarjeta SD en tu PC, luego renombra los archivos `sysNAND.bin` y `emuNAND.bin` *(Si tienes uno)* como `sysNAND-OLD.bin` y `emuNAND-OLD.bin` *(Si tienes uno)*
+9. Copia `sysNAND-OLD.bin` y `emuNAND-OLD.bin` *(Si tienes uno)* en una carpeta segura en tu PC en caso que quieras volver a esta versión.
+10. Elimina `sysNAND-OLD.bin` y `emuNAND-OLD.bin` *(Si tienes uno)* de tu tarjeta SD.
 18. Reinserta tu tarjeta SD en tu 3DS, luego presiona Start para reiniciar tu 3DS.
 9. Ve a `https://dukesrg.github.io/?rxTools/sys/code.bin` en tu 3DS.
 10. Mantén presionado L mientras inicias rxTools (presiona L nuevamente si aparece un error).
