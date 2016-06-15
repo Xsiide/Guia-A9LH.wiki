@@ -1,5 +1,8 @@
 ##[AGE (a9lh guide enhancement)](http://bob.me.tz/age/)
 
+[**Guía original en inglés por Plailect**](https://github.com/Plailect/Guide/wiki)
+
+
 #### Lee todas las páginas introductorias antes de empezar.
 
 **Antes de empezar con la guía, debes saber los riesgos del hacking de 3DS: CADA VEZ que modificas tu sistema, hay un riesgo potencial de un brick NO RECUPERABLE. Son raros, pero existiendo la posibilidad asegúrate de seguir EXACTAMENTE TODAS las instrucciones de la guía.**
