@@ -60,7 +60,7 @@
   **A:** Una vez completada la guía, puedes transferir el sistema desde y hacia una 2DS/3DS con arm9loaderhax como si fuese una consola stock o con EmuNAND (en la transferencia se perderán los juegos / temas / DLC no legítimos; las partidas guardadas se mantendrán incluso para los juegos borrados).
 
 + <a name="faq_nopc" />**Q:** *¿Puedo realizar la guía sin un PC (ejm. un teléfono Android)?*    
-  **A:** Puedes hacerlo hasta la parte 3 de la guía (configurar una emuNAND). Sin embargo, la parte 4 requiere un PC para inectar la app "Salud y Seguridad".
+  **A:** Puedes hacerlo hasta la parte 3 de la guía (configurar una emuNAND). Sin embargo, la parte 4 requiere un PC para inyectar la app "Salud y Seguridad".
 
 + <a name="faq_problem" />**Q:** *¡Ayuda! Algo malo sucedió y mi sistema no inicia...*    
   **A:** Por favor ve la sección [[Solución de problemas|Troubleshooting]].
