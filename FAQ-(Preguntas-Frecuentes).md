@@ -45,22 +45,22 @@
   **A:** Para soporte, contáctame o contacta a cualquier operador del canal [#3dshacks en Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 + <a name="faq_le4gbsd" />**Q:** *¿Puedo realizar la guía con una tarjeta SD de 4GB (o más pequeña)?*    
-  **A:** You might be able to make do with 4GB, but any smaller is pushing it, because the emuNAND itself will take up about 1GB of your card and NAND backups are large. You may have to unmount your SD to transfer files to or from your computer more frequently than the guide instructs. Do so at your own risk.
+  **A:** Puede hacerlo con 4 GB, pero es el tamaño justo, porque la propia emuNAND ocupa 1 GB de la tarjeta y los backups de la NAND son grandes. Puede que tengas que desmontar tu tarjeta SD para transferir los archivos hacia o desde el PC con mayor frecuencia que lo mencionado ne la guía. Hazlo bajo tu propio riesgo
 
-+ <a name="faq_ge128gbsd" />**Q:** *Can I use a 128 GB (or larger) SD card?*    
-  **A:** Yes, but some users have reported slowdowns when using such large sizes. Note that you cannot format the card with exFAT; you need to format it with FAT32.
++ <a name="faq_ge128gbsd" />**Q:** *¡Puedo usar una tarjeta SD de 128gb (o mayor)?*    
+  **A:** Sí, pero algunos usuarios han reportado ralentizaciones cuando se utiliza este tipo de tarjetas. Ten en cuenta que no se puede formatear la tarjeta en exFAT; se debe formatear en FAT32.
 
-+ <a name="faq_movesd" />**Q:** *How do I move to a new SD card at the end of this?*    
-  **A:** Just copy all the files to the new SD card.
++ <a name="faq_movesd" />**Q:** *¿Cómo cambio a una nueva tarjeta SD al final de la guía?*    
+  **A:** Sólo copia todos los archivos a la tarjeta SD nueva.
 
-+ <a name="faq_NNID" />**Q:** *Can I keep my NNID?*    
-  **A:** If you start with an NNID and follow every step, you will end up keeping your NNID at the end.
++ <a name="faq_NNID" />**Q:** *¿puedo mantener mi NNID?*    
+  **A:** Si comienzas la guía con un NNID y sigues cada paso, al final mantendrás tu NNID.
 
-+ <a name="faq_systransfer" />**Q:** *What about System Transfers?*    
-  **A:** Once you have completed the guide, you can system transfer to and from an arm9loaderhax'd 3DS or 2DS exactly like you would a regular stock console or EmuNAND (you will lose any non-legitimate games/themes/DLC in the transfer; saves will stay even for games that are lost).
++ <a name="faq_systransfer" />**Q:** *¿Que hay sobre la Transferencia de Sistema?*    
+  **A:** Una vez completada la guía, puedes transferir el sistema desde y hacia una 2DS/3DS con arm9loaderhax como si fuese una consola stock o con EmuNAND (en la transferencia se perderán los juegos / temas / DLC no legítimos; las partidas guardadas se mantendrán incluso para los juegos borrados).
 
-+ <a name="faq_nopc" />**Q:** *Can I do this without a computer (e.g. an Android phone)?*    
-  **A:** You may be able to complete up to part 3 of the guide (getting emuNAND running). However, part 4 as of now requires a computer to inject FBI into Health & Safety.
++ <a name="faq_nopc" />**Q:** *¿Puedo realizar la guía sin un PC (ejm. un teléfono Android)?*    
+  **A:** Puedes hacerlo hasta la parte 3 de la guía (configurar una emuNAND). Sin embargo, la parte 4 requiere un PC para inectar la app "Salud y Seguridad".
 
-+ <a name="faq_problem" />**Q:** *Help! Something bad happened and now I cannot boot...*    
-  **A:** Please look at the [[troubleshooting guide|Troubleshooting]].
++ <a name="faq_problem" />**Q:** *¡Ayuda! Algo malo sucedió y mi sistema no inicia...*    
+  **A:** Por favor ve la sección [[Solución de problemas|Troubleshooting]].
