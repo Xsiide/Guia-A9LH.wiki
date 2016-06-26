@@ -1,4 +1,4 @@
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+**Antes de empezar con la guía, debes saber los riesgos del hacking de 3DS: CADA VEZ que modificas tu sistema, hay un riesgo potencial de un brick NO RECUPERABLE. Son raros, pero existiendo la posibilidad asegúrate de seguir EXACTAMENTE TODAS las instrucciones de la guía.**
 
 Each part of this guide is designed to be able to be used independently from the other parts, so anyone can start at the part that applies to their situation. As a result, software may be listed multiple times in different "What you need" sections. You do not need to download software multiple times.
 
